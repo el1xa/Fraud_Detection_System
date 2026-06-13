@@ -78,8 +78,9 @@ fraud-detection-engine/
 │   └── auditModel.js      # MongoDB security event schema
 ├── routes/
 │   └── auth.js            # Auth endpoints
-├── schema.sql             # PostgreSQL schema (IAM tables)
-├── seed.sql               # Default roles, permissions, users
+├── sql               
+│   └── iam_schema.js      # PostgreSQL schema (IAM tables)
+│   └── iam_schema.js      # Default roles, permissions, users
 └── server.js              # Entry point
 ```
 
