@@ -1,0 +1,8 @@
+#Dependencies
+node_modules
+
+# Environment variables (contains real passwords and secrets)
+.env
+
+# one-time utility scripts
+generateHash.js
