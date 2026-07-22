@@ -79,8 +79,8 @@ fraud-detection-engine/
 ├── routes/
 │   └── auth.js            # Auth endpoints
 ├── sql               
-│   └── iam_schema.js      # PostgreSQL schema (IAM tables)
-│   └── iam_schema.js      # Default roles, permissions, users
+│   └── iam_schema.sql     # PostgreSQL schema (IAM tables)
+│   └── iam_schema.sql     # Default roles, permissions, users
 └── server.js              # Entry point
 ```
 
@@ -135,7 +135,7 @@ node server.js
 
 ### Auth Routes
 
-| Method | Endpoint | Description | Auth Required |
+| Method | Endpoint | Description | JWT Auth Required during login|
 |---|---|---|---|
 | POST | /auth/register | Register new user | No |
 | POST | /auth/login | Login, returns JWT | No |
@@ -179,12 +179,9 @@ Every security-relevant action is recorded:
 
 ## Planned Improvements
 
-- [ ] Google OAuth / SSO (user_identities table is schema-ready)
 - [ ] ABAC time-based enforcement in middleware (columns already in user_roles)
 - [ ] Refresh token rotation
 - [ ] IP-based rate limiting
-- [ ] Brute force detection across IPs via MongoDB aggregation
-- [ ] Threat detection dashboard
 
 ## Key Security Concepts Applied
 
